@@ -1,0 +1,12 @@
+name: healthcare-front-desk-agent
+description: A healthcare front-desk conversational agent for patient registration, intake, and appointment preparation. Built with Microsoft Agent Framework v1.
+template:
+  kind: hosted
+  protocols:
+    - name: responses
+      version: "1"
+  environment_variables:
+    - name: FOUNDRY_PROJECT_ENDPOINT
+      description: Azure AI Foundry project endpoint URL
+    - name: FOUNDRY_MODEL_DEPLOYMENT_NAME
+      description: Model deployment name (e.g. gpt-4o)
