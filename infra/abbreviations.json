@@ -1,0 +1,8 @@
+{
+  "containerAppsEnvironment": "cae",
+  "containerApp": "ca",
+  "containerRegistry": "cr",
+  "logAnalyticsWorkspace": "log",
+  "managedIdentityUserAssignedIdentities": "id",
+  "resourcesResourceGroups": "rg"
+}

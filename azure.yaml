@@ -1,0 +1,13 @@
+name: mafv1
+metadata:
+  template: azd-init@1.11.0
+
+services:
+  agent:
+    project: .
+    language: python
+    host: containerapp
+    docker:
+      path: ./Dockerfile
+      context: .
+      remoteBuild: true
